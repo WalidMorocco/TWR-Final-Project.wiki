@@ -1,5 +1,6 @@
 # Use Case Diagram
-![CoffeeMe Use Case Diagram](https://user-images.githubusercontent.com/97858077/196825956-9b0255e2-ef92-41ca-b8e5-0f894392234e.png)
+![CoffeeMe Use Case Diagram](https://user-images.githubusercontent.com/97858077/198884892-d79b95df-d41d-4455-84fb-41c94a2b3e39.png)
+
 
 https://drive.google.com/file/d/1dWF43CcsX_oe8CZkfPF9xtgvMZ5AbJiu/view?usp=sharing
 
