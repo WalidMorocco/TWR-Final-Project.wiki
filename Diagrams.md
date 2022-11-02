@@ -5,4 +5,4 @@
 https://drive.google.com/file/d/1dWF43CcsX_oe8CZkfPF9xtgvMZ5AbJiu/view?usp=sharing
 
 # Entity Relationship Diagram
-![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/199577266-e25d7f91-2a94-4fa9-b9d0-279f482d2957.png)
+![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/199580382-6fd4a0da-24e2-4a6c-a6cc-ba239073ae53.png)
