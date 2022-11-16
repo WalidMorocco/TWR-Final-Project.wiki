@@ -8,7 +8,7 @@ https://drive.google.com/file/d/1dWF43CcsX_oe8CZkfPF9xtgvMZ5AbJiu/view?usp=shari
 ![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/199580382-6fd4a0da-24e2-4a6c-a6cc-ba239073ae53.png)
 
 # Activity Diagrams
-[CoffeeMe Activity Diagram.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10026285/Coffee.Me_Activity.pdf)
+[CoffeeMe Activity Diagrams.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10026285/Coffee.Me_Activity.pdf)
 
 # Class Diagram
 ![CoffeeMe Class Diagram](https://user-images.githubusercontent.com/97858077/202288056-ba1c54ff-f599-4399-af53-97f4300305e0.png)
