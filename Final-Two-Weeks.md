@@ -11,9 +11,9 @@
 ## Presentation
 * Improve existing presentation
 * Add all the stuff
-##Wiki
+## Wiki
 * Make sure everything is uploaded!!!
 
-#W10
-##Presentation
-*Assign roles and practice slides 
+# W10
+## Presentation
+* Assign roles and practice slides 
