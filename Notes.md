@@ -1,18 +1,18 @@
 # Next quarter gantt
-1 Initial Project Setup
+## Initial Project Setup - W1
 * **Setup**: IDEs, API keys, mongoAtlas, CDN, Git, Heroku, libraries (passport, etc.)
 * **Test Data Sources**: APIs, mongo, CDN
 * **Review class diagram**: Make required changes
 * **Create mock data**: Mock API, mongo and CDN data
-2,3,4,5 Backend Development
+## Backend Development - W2,3,4,5
 * **Plan back end work**
 * **Develop BACKEND functionality**
-6,7 Frontend development
+## Frontend development - W6,7
 * **Plan front end work**: Discuss and divide work.
 * **Develop basic front end functionality**: Styling not important for now.
-8,9 Testing
+## Testing - W8,9
 * **Write unit tests** 
 * **Manual Testing**
-10 
+## Final - W10 
 * **Wiki**
 * **Presentation**
