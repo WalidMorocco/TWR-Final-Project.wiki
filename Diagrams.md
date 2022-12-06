@@ -2,8 +2,7 @@
 
 https://drive.google.com/file/d/1dWF43CcsX_oe8CZkfPF9xtgvMZ5AbJiu/view?usp=sharing
 
-# Entity Relationship Diagram
-![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/199580382-6fd4a0da-24e2-4a6c-a6cc-ba239073ae53.png)
+
 
 # Activity Diagrams
 [CoffeeMe Activity Diagrams.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10026285/Coffee.Me_Activity.pdf)
