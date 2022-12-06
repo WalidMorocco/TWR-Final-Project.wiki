@@ -1,7 +1,4 @@
 # W9
-## Finalize Gantt
-* Add to the first 10 weeks
-* Add all the tasks for next quarter
 ## Implement feedback
 ## Wireframe
 * Responsive
