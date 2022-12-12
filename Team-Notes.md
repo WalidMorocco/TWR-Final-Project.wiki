@@ -9,7 +9,7 @@
 * Settings
 
 ## To Finalize
-#Wireframe
+# Wireframe
 * Responsive
 * Scroll direction of cards (separate tabs?)
 * Add search radius control to profile settings
