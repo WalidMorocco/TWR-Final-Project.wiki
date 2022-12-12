@@ -1,2 +1,2 @@
 Welcome to the Team TWR wiki!
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCoffee_bean&psig=AOvVaw32iA6Cu21-6Qvrs_3WJk1f&ust=1670943578840000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCPD0xIWs9PsCFQAAAAAdAAAAABAd)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg)
