@@ -1,3 +1,13 @@
+# General Layout
+* Dashboard
+* Nearby Stores
+* Login/signup
+* Menu
+* Create a store
+* Store Details
+* Favorites
+* Settings
+
 # Final Two Weeks
 ## Implement feedback
 ## Wireframe
