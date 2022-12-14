@@ -1,5 +1,5 @@
 # Wireframe
-[W4.-.Wireframe.-.TWR_Final.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10230758/W4.-.Wireframe.-.TWR_Final.docx)
+[Wireframe.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10230868/Wireframe.docx)
 
 [Figma Prototype](https://www.figma.com/file/dQBoh1lvS8pbUxqUtWoF9Z/CoffeeMe?node-id=7%3A12)
 
