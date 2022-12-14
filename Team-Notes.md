@@ -9,15 +9,8 @@
 * Settings
 
 # To Finalize
-## Wireframe
-* Responsive
-* Scroll direction of cards (separate tabs?)
-* Add search radius control to profile settings
 ## Wiki
 * Make sure everything is uploaded!!!
-## Presentation
-* Wireframe Walkthrough
-* Assign roles and practice slides
 
 # Next quarter work
 ## Initial Project Setup - W1
