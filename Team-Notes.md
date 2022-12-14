@@ -1,17 +1,3 @@
-# General Layout
-* Dashboard
-* Nearby Stores
-* Login/signup
-* Menu
-* Create a store
-* Store Details
-* Favorites
-* Settings
-
-# To Finalize
-## Wiki
-* Make sure everything is uploaded!!!
-
 # Next quarter work
 ## Initial Project Setup - W1
 * **Setup**: IDEs, API keys, mongoAtlas, CDN, Git, Heroku, libraries (passport, etc.)
