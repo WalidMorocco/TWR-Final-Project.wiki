@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## Introduction
 
 At CoffeeMe, we are committed to protecting the privacy of our users. This Privacy Policy outlines the types of information we collect, how we use and protect it, and the choices available to our users regarding its use. This policy applies to all users of the CoffeeMe, regardless of the method of access or device used.
