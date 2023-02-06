@@ -1,10 +1,10 @@
-# Week 1
+# **Week 1**
 ## Project Proposal
 [Team TWR Project Proposal.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9923190/Team.TWR.Project.Proposal.docx)
-# Week 2
+# **Week 2**
 ## Status Report
 [TWR Project Status Report - Week 2.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9825076/TWR.Project.Status.Report.-.Week.2.docx)
-# Week 3
+# **Week 3**
 ## Use Case Diagram
 ![CoffeeMe Use Case Diagram](https://user-images.githubusercontent.com/97858077/199563960-173d21c7-adb2-4fc6-987a-6d6355fea11d.png)
 
@@ -12,7 +12,7 @@
 
 ## Status Report
 [TWR Project Status Report - Week 3.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9825077/TWR.Project.Status.Report.-.Week.3.docx)
-# Week 4
+# **Week 4**
 ## Wireframe
 [Wireframe.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10230868/Wireframe.docx)
 
@@ -20,7 +20,7 @@
 
 ## Status Report
 [TWR Project Status Report - Week 4.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9872468/TWR.Project.Status.Report.-.Week.4.docx)
-# Week 5
+# **Week 5**
 ## Entity Relationship Diagram
 ![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/199580382-6fd4a0da-24e2-4a6c-a6cc-ba239073ae53.png)
 
@@ -31,13 +31,13 @@
 
 ## Status Report
 [TWR Project Status Report - Week 5.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10025456/TWR.Project.Status.Report.-.Week.5.docx)
-# Week 6
+# **Week 6**
 ## Status Report
-# Week 7
+# **Week 7**
 ## Status Report
-# Week 8
+# **Week 8**
 ## Status Report
-# Week 9
+# **Week 9**
 ## Status Report
-# Week 10
+# **Week 10**
 ## Status Report
