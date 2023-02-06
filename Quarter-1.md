@@ -3,6 +3,7 @@
 [Team TWR Project Proposal.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9923190/Team.TWR.Project.Proposal.docx)
 # Week 2
 ## Status Report
+[TWR Project Status Report - Week 2.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9825076/TWR.Project.Status.Report.-.Week.2.docx)
 # Week 3
 ## Status Report
 # Week 4
