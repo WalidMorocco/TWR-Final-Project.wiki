@@ -1,1 +1,12 @@
 # Week 1
+## Project Proposal - MVP
+[Team TWR Project Proposal - MVP.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10429521/Team.TWR.Project.Proposal.-.MVP.docx)
+# Week 2
+# Week 3
+# Week 4
+# Week 5
+# Week 6
+# Week 7
+# Week 8
+# Week 9
+# Week 10
