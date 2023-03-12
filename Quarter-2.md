@@ -11,6 +11,9 @@
 [TWR Project Status Report - Week 3.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10539995/TWR.Project.Status.Report.-.Week.3.docx)
 
 # Week 4
+# Status Report
+[TWR Project Status Report - Week 4.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10540000/TWR.Project.Status.Report.-.Week.4.docx)
+
 # Week 5
 # Week 6
 # Week 7
