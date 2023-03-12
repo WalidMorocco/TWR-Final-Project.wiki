@@ -22,12 +22,22 @@
 [Mid-Term Presentation.pptx](https://github.com/WalidMorocco/TWR-Final-Project/files/10669960/Mid-Term.Presentation.pptx)
 
 # Week 6
-#
+## Status Report
+[TWR Project Status Report - Week 6.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10779306/TWR.Project.Status.Report.-.Week.6.docx)
+
 # Week 7
-#
+## Status Report
+[TWR Project Status Report - Week 7.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10952257/TWR.Project.Status.Report.-.Week.7.docx)
+
 # Week 8
-#
+## Status Report
+[TWR Project Status Report - Week 8.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10952262/TWR.Project.Status.Report.-.Week.8.docx)
+
 # Week 9
-#
+## Status Report
+[TWR Project Status Report - Week 9.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10952267/TWR.Project.Status.Report.-.Week.9.docx)
+
 # Week 10
-#
+## Final Presentation
+## Proposal
+## Final Gantt
