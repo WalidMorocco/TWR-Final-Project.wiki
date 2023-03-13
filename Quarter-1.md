@@ -6,7 +6,7 @@
 [TWR Project Status Report - Week 2.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9825076/TWR.Project.Status.Report.-.Week.2.docx)
 # **Week 3**
 ## Use Case Diagram
-![CoffeeMe Use Case Diagram](https://user-images.githubusercontent.com/97858077/199563960-173d21c7-adb2-4fc6-987a-6d6355fea11d.png)
+![CoffeeMe Use Case Diagram](https://user-images.githubusercontent.com/97858077/224622221-c8413d61-0152-49aa-ae5a-0f18e232fdee.png)
 
 [Diagrams.net link](https://drive.google.com/file/d/1dWF43CcsX_oe8CZkfPF9xtgvMZ5AbJiu/view?usp=sharing)
 
