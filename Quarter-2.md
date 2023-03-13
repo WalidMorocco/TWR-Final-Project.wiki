@@ -39,9 +39,15 @@
 
 # Week 10
 ## Final Presentation
+
 ## Proposal
 [Team TWR Project Proposal.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10955002/Team.TWR.Project.Proposal.docx)
 
 ## Final Gantt
 [TWR Final Gantt.xlsx](https://github.com/WalidMorocco/TWR-Final-Project/files/10954931/TWR.Final.Gantt.xlsx)
+
+## User Guide
+[CoffeeMe User Guide.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10960985/CoffeeMe.User.Guide.pdf)
+
+## Technical Documentation
 
