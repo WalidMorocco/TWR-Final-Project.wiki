@@ -39,6 +39,7 @@
 
 # Week 10
 ## Final Presentation
+[Final Presentation.pptx](https://github.com/WalidMorocco/TWR-Final-Project/files/10961171/Final.Presentation.pptx)
 
 ## Proposal
 [Team TWR Project Proposal.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/10955002/Team.TWR.Project.Proposal.docx)
