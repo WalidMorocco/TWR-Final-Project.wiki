@@ -51,4 +51,4 @@
 [CoffeeMe User Guide.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10960985/CoffeeMe.User.Guide.pdf)
 
 ## Technical Documentation
-
+[Technical Documentation.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10961756/Technical.Documentation.pdf)
