@@ -22,7 +22,7 @@
 [TWR Project Status Report - Week 4.docx](https://github.com/WalidMorocco/TWR-Final-Project/files/9872468/TWR.Project.Status.Report.-.Week.4.docx)
 # **Week 5**
 ## Entity Relationship Diagram
-![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/224615177-4a3c60b8-e1f9-42b7-81cd-79942831af82.png)
+![W5 - ERD - TWR](https://user-images.githubusercontent.com/97858077/224638661-411210eb-cba8-4290-a618-627266def0a8.png)
 
 [Lucidchart link](https://lucid.app/lucidchart/c13e8fa5-a9ba-4f08-bb0a-db75e2ef2f96/edit?viewport_loc=-595%2C-1368%2C2937%2C1521%2C0_0&invitationId=inv_7f9bd256-bf24-4eae-b36b-7a99d53b6650)
 
