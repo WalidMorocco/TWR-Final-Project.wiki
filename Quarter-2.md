@@ -41,3 +41,5 @@
 ## Final Presentation
 ## Proposal
 ## Final Gantt
+[TWR Final Gantt.xlsx](https://github.com/WalidMorocco/TWR-Final-Project/files/10954931/TWR.Final.Gantt.xlsx)
+
