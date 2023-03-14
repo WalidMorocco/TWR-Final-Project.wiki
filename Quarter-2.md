@@ -52,3 +52,6 @@
 
 ## Technical Documentation
 [Technical Documentation.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10961756/Technical.Documentation.pdf)
+
+## Deployment Instructions
+[Deployment Instructions.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10963375/Deployment.Instructions.pdf)
