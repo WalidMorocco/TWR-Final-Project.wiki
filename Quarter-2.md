@@ -55,3 +55,6 @@
 
 ## Deployment Instructions
 [Deployment Instructions.pdf](https://github.com/WalidMorocco/TWR-Final-Project/files/10963375/Deployment.Instructions.pdf)
+
+## Postman Requests For API Testing
+[CoffeeMe.postman_collection.zip](https://github.com/WalidMorocco/TWR-Final-Project/files/10963395/CoffeeMe.postman_collection.zip)
